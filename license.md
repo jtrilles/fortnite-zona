@@ -150,4 +150,4 @@ administrador, y faltar el runtime de Visual C++.
 
 ---
 
-*Fortnite · Actualizado 2026-12-14 · Compartido bajo licencia MIT*
+*Fortnite · Actualizado 2026-12-15 · Compartido bajo licencia MIT*
